@@ -116,3 +116,24 @@
 		/delete-node/ timing@oplus_fhd_120;
 	};
 };
+
+/* Accept the sunlight boost level (the HBM_MAX 51h value) as normal brightness. */
+&dsi_panel_AC180_P_3_A0020_dsc_cmd {
+	qcom,mdss-dsi-bl-max-level = <4333>;
+	qcom,mdss-brightness-max-level = <4333>;
+};
+
+&dsi_panel_AD296_P_3_A0020_dsc_cmd {
+	qcom,mdss-dsi-bl-max-level = <4333>;
+	qcom,mdss-brightness-max-level = <4333>;
+};
+
+&dsi_panel_AD296_P_3_A0020_dsc_cmd_evt {
+	qcom,mdss-dsi-bl-max-level = <4333>;
+	qcom,mdss-brightness-max-level = <4333>;
+};
+
+&dsi_panel_AA601_P_7_A0020_dsc_cmd {
+	qcom,mdss-dsi-bl-max-level = <4333>;
+	qcom,mdss-brightness-max-level = <4333>;
+};
